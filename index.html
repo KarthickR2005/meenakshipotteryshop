@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meenakshi Manpandam - Traditional Tamil Pottery</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Kavivanar&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="top-marquee">
+        <div class="marquee-content">
+            Meenakshi Natarajan Manpandam – Madurai, Valayankulam &nbsp;&nbsp;|&nbsp;&nbsp; 100% Authentic Traditional Tamil Clay Pottery &nbsp;&nbsp;|&nbsp;&nbsp; Meenakshi Natarajan Manpandam – Madurai, Valayankulam
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="brand-logo">
+                
+                Meenakshi Manpandam
+                <span class="tamil-text">மீனாட்சி நடராஜன் மண்பாண்டம்</span>
+            </a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#categories">Shop</a>
+                <a href="#collection">Collection</a>
+            </div>
+            <div class="nav-actions">
+                <div class="cart-icon-container" title="View Cart">
+                    <button id="cart-btn" class="icon-btn">🛒</button>
+                    <span id="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-divine-layout">
+            <div class="divine-image-container left-idol fade-in">
+                
+            </div>
+            <div class="hero-content fade-in">
+                <h1 class="hero-title">Authentic Tamil Clay Pottery</h1>
+                <p class="hero-subtitle tamil-text">தமிழர் மண் பானை பாரம்பரியம்</p>
+                <a href="#collection" class="cta-btn">Shop Now</a>
+            </div>
+            <div class="divine-image-container right-idol fade-in">
+               
+            </div>
+        </div>
+    </section>
+
+    <div class="temple-divider"></div>
+
+    <section id="categories" class="section-container">
+        <h2 class="section-title text-center">Featured Categories</h2>
+        <div class="category-grid">
+            <div class="category-card fade-in" onclick="filterProducts('cooking-pots')">
+                <img src="IMAGES/cooking pots.jpg" alt="Cooking Clay Pots">
+                <div class="category-overlay">
+                    <h3>Cooking Pots</h3>
+                    <p class="tamil-text">சமையல் மண்பானை</p>
+                </div>
+            </div>
+            <div class="category-card fade-in" onclick="filterProducts('flower-pots')">
+                <img src="IMAGES/Flower pot.png" alt="Flower Pots">
+                <div class="category-overlay">
+                    <h3>Garden & Outdoors</h3>
+                    <p class="tamil-text">பூ தொட்டி</p>
+                </div>
+            </div>
+            <div class="category-card fade-in" onclick="filterProducts('water-storage')">
+                <img src="IMAGES/water pot.jpg" alt="Water Storage Pots">
+                <div class="category-overlay">
+                    <h3>Water Storage</h3>
+                    <p class="tamil-text">தண்ணீர் பானை</p>
+                </div>
+            </div>
+            <div class="category-card fade-in" onclick="filterProducts('puja-items')">
+                <img src="IMAGES/divine products.jpg",, alt="Traditional Mud Lamps">
+                <div class="category-overlay">
+                    <h3>Divine & Puja</h3>
+                    <p class="tamil-text">பூஜை பொருட்கள்</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="temple-divider"></div>
+
+    <section id="collection" class="section-container bg-sand rounded-section">
+        <div class="collection-header">
+            <h2 class="section-title">Our Premium Collection</h2>
+            <div class="filter-container">
+                <select id="category-filter" onchange="filterProducts(this.value)">
+                    <option value="all">All Items</option>
+                    <option value="cooking-pots">Cooking Pots</option>
+                    <option value="serveware">Serveware & Kitchen</option>
+                    <option value="water-storage">Water Storage</option>
+                    <option value="flower-pots">Garden & Outdoors</option>
+                    <option value="decorative-pots">Home Decor</option>
+                    <option value="puja-items">Divine & Puja Items</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+            
+            <div class="product-card fade-in visible" data-category="cooking-pots">
+                <div class="product-img-wrapper">
+                    <img src="IMAGES/Pot cooking 350.jpg" alt="Traditional Cooking Pot">
+                </div>
+                <div class="product-info-wrapper">
+                    <h3>Traditional Cooking Pot <br><span class="tamil-text" style="font-size:1rem; font-weight:normal;">சமையல் மண்பானை</span></h3>
+                    <p class="product-desc">Handcrafted for perfect daily cooking. Retains heat and natural minerals.</p>
+                </div>
+                <div class="product-bottom">
+                    <span class="product-price">₹450</span>
+                    <button class="add-to-cart-btn" onclick="addToCart(1, 'Traditional Cooking Pot', 450, this)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <div class="product-card fade-in visible" data-category="cooking-pots">
+                <div class="product-img-wrapper">
+                    <img src="IMAGES/MeenChatti.jpg" alt="Meen Kuzhambu Satti">
+                </div>
+                <div class="product-info-wrapper">
+                    <h3>Meen Kuzhambu Satti <br><span class="tamil-text" style="font-size:1rem; font-weight:normal;">மீன்குழம்பு சட்டி</span></h3>
+                    <p class="product-desc">A wide, shallow clay pan ideal for authentic Tamil Nadu fish curries.</p>
+                </div>
+                <div class="product-bottom">
+                    <span class="product-price">₹350</span>
+                    <button class="add-to-cart-btn" onclick="addToCart(2, 'Meen Kuzhambu Satti', 350, this)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <div class="product-card fade-in visible" data-category="cooking-pots">
+                <div class="product-img-wrapper">
+                    <img src="IMAGES/dosatawa.png" alt="Clay Dosai Kal (Tawa)">
+                </div>
+                <div class="product-info-wrapper">
+                    <h3>Clay Dosai Kal (Tawa) <br><span class="tamil-text" style="font-size:1rem; font-weight:normal;">மண் தோசைக்கல்</span></h3>
+                    <p class="product-desc">Perfectly seasoned clay tawa for crispy, oil-free traditional dosas.</p>
+                </div>
+                <div class="product-bottom">
+                    <span class="product-price">₹280</span>
+                    <button class="add-to-cart-btn" onclick="addToCart(3, 'Clay Dosai Kal', 280, this)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <div class="product-card fade-in visible" data-category="serveware">
+                <div class="product-img-wrapper">
+                    <img src="IMAGES/thair kinam.jpg" alt="Thayir Satti (Curd Pot)">
+                </div>
+                <div class="product-info-wrapper">
+                    <h3>Thayir Satti (Curd Pot) <br><span class="tamil-text" style="font-size:1rem; font-weight:normal;">தயிர் சட்டி</span></h3>
+                    <p class="product-desc">Thick terracotta pot for setting thick, sweet, and naturally cool curd.</p>
+                </div>
+                <div class="product-bottom">
+                    <span class="product-price">₹200</span>
+                    <button class="add-to-cart-btn" onclick="addToCart(4, 'Thayir Satti', 200, this)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <div class="product-card fade-in visible" data-category="water-storage">
+                <div class="product-img-wrapper">
+                    <img src="IMAGES/water storage jug.jpg" alt="Alkaline Water Jug">
+                </div>
+                <div class="product-info-wrapper">
+                    <h3>Alkaline Water Jug <br><span class="tamil-text" style="font-size:1rem; font-weight:normal;">தண்ணீர் பானை</span></h3>
+                    <p class="product-desc">Naturally cools water and maintains its alkaline perfection. Includes clay lid.</p>
+                </div>
+                <div class="product-bottom">
+                    <span class="product-price">₹600</span>
+                    <button class="add-to-cart-btn" onclick="addToCart(5, 'Alkaline Water Jug', 600, this)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <div class="product-card fade-in visible" data-category="water-storage">
+                <div class="product-img-wrapper">
+                    <img src="IMAGES/1 lit watter bottle.jpg" alt="Terracotta Water Bottle">
+                </div>
+                <div class="product-info-wrapper">
+                    <h3>Terracotta Water Bottle <br><span class="tamil-text" style="font-size:1rem; font-weight:normal;">மண் தண்ணீர் பாட்டில்</span></h3>
+                    <p class="product-desc">Eco-friendly 1-liter clay bottle for naturally chilled water on the go.</p>
+                </div>
+                <div class="product-bottom">
+                    <span class="product-price">₹350</span>
+                    <button class="add-to-cart-btn" onclick="addToCart(6, 'Terracotta Water Bottle', 350, this)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <div class="product-card fade-in visible" data-category="flower-pots">
+                <div class="product-img-wrapper">
+                    <img src="IMAGES/flowerpotpoothotti.jpg" alt="Terracotta Flower Pot">
+                </div>
+                <div class="product-info-wrapper">
+                    <h3>Terracotta Flower Pot <br><span class="tamil-text" style="font-size:1rem; font-weight:normal;">பூ தொட்டி</span></h3>
+                    <p class="product-desc">Breathable terracotta ideal for indoor or outdoor plants.</p>
+                </div>
+                <div class="product-bottom">
+                    <span class="product-price">₹250</span>
+                    <button class="add-to-cart-btn" onclick="addToCart(7, 'Terracotta Flower Pot', 250, this)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <div class="product-card fade-in visible" data-category="flower-pots">
+                <div class="product-img-wrapper">
+                    <img src="IMAGES/birdhanging pot.png" alt="Hanging Bird Feeder">
+                </div>
+                <div class="product-info-wrapper">
+                    <h3>Hanging Bird Feeder <br><span class="tamil-text" style="font-size:1rem; font-weight:normal;">பறவை தண்ணீர் தொட்டி</span></h3>
+                    <p class="product-desc">Beautiful clay basin to hang in your garden for birds.</p>
+                </div>
+                <div class="product-bottom">
+                    <span class="product-price">₹180</span>
+                    <button class="add-to-cart-btn" onclick="addToCart(8, 'Hanging Bird Feeder', 180, this)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <div class="product-card fade-in visible" data-category="decorative-pots">
+                <div class="product-img-wrapper">
+                    <img src="IMAGES/decarative pots.jpg" alt="Hand-painted Decorative Urn">
+                </div>
+                <div class="product-info-wrapper">
+                    <h3>Hand-painted Urn <br><span class="tamil-text" style="font-size:1rem; font-weight:normal;">அலங்கார பானை</span></h3>
+                    <p class="product-desc">Premium interior decor piece, adorned with intricate traditional patterns.</p>
+                </div>
+                <div class="product-bottom">
+                    <span class="product-price">₹1200</span>
+                    <button class="add-to-cart-btn" onclick="addToCart(9, 'Hand-painted Urn', 1200, this)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <div class="product-card fade-in visible" data-category="serveware">
+                <div class="product-img-wrapper">
+                    <img src="IMAGES/serving bowl set.jpg" alt="Clay Serving Bowl Set">
+                </div>
+                <div class="product-info-wrapper">
+                    <h3>Clay Serving Bowl Set <br><span class="tamil-text" style="font-size:1rem; font-weight:normal;">பரிமாறும் கிண்ணம்</span></h3>
+                    <p class="product-desc">Set of 3 elegant clay bowls with lids to keep food warm and aromatic.</p>
+                </div>
+                <div class="product-bottom">
+                    <span class="product-price">₹850</span>
+                    <button class="add-to-cart-btn" onclick="addToCart(10, 'Clay Serving Bowl Set', 850, this)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <div class="product-card fade-in visible" data-category="puja-items">
+                <div class="product-img-wrapper">
+                    <img src="IMAGES/10set deepam.jpg" alt="Agal Vilakku Set">
+                </div>
+                <div class="product-info-wrapper">
+                    <h3>Agal Vilakku Set (10 Pcs) <br><span class="tamil-text" style="font-size:1rem; font-weight:normal;">அகல் விளக்கு</span></h3>
+                    <p class="product-desc">Set of 10 purely handmade clay oil lamps for divine poojas and Deepam.</p>
+                </div>
+                <div class="product-bottom">
+                    <span class="product-price">₹200</span>
+                    <button class="add-to-cart-btn" onclick="addToCart(11, 'Agal Vilakku Set', 200, this)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <div class="product-card fade-in visible" data-category="puja-items">
+                <div class="product-img-wrapper">
+                    <img src="IMAGES/incense holder.jpg" alt="Clay Incense Holder">
+                </div>
+                <div class="product-info-wrapper">
+                    <h3>Clay Incense Holder <br><span class="tamil-text" style="font-size:1rem; font-weight:normal;">ஊதுபத்தி ஸ்டாண்ட்</span></h3>
+                    <p class="product-desc">Traditional ash-catcher clay stand for incense sticks and dhoop.</p>
+                </div>
+                <div class="product-bottom">
+                    <span class="product-price">₹120</span>
+                    <button class="add-to-cart-btn" onclick="addToCart(12, 'Clay Incense Holder', 120, this)">ADD TO CART</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="culture-section text-center">
+        <div class="section-container border-temple-wrap fade-in">
+            <h2 class="section-title">The Heritage of Valayankulam</h2>
+            <p style="font-size: 1.1rem; max-width: 800px; margin: 0 auto; line-height: 1.8; color: var(--text-secondary);">
+                Every pot we craft carries the blessings of Goddess Meenakshi. From the sacred soils of Madurai, our artisans shape clay with devotion, preserving a millennia-old Tamil tradition. Cooking in clay is not just culinary perfection—it is a spiritual connection to the earth, enhancing health and preserving the authentic flavors of our ancestors.
+            </p>
+        </div>
+    </section>
+
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h2>Your Cart 🧺</h2>
+            <button id="close-cart" class="icon-btn">✖</button>
+        </div>
+        <div id="cart-items" class="cart-items">
+            </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span style="color: var(--deep-maroon); font-weight: bold;">₹<span id="cart-total-price">0</span></span>
+            </div>
+        </div>
+    </div>
+
+    <div id="cart-overlay" class="cart-overlay"></div>
+
+    <a href="https://wa.me/916380912167?text=I%20want%20to%20order%20clay%20pots%20from%20Meenakshi%20Manpandam" target="_blank" class="whatsapp-float fade-in visible" title="Order via WhatsApp">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </a>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h2>Meenakshi Manpandam</h2>
+                <p>Preserving Tamil Nadu's pottery heritage.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Contact Us</h3>
+                <p>📍 Valayankulam, Madurai, Tamil Nadu, India</p>
+                <p>📞 +91 6380912167</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Meenakshi Natarajan Manpandam. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
